@@ -1,4 +1,7 @@
-|Threat ID|	Asset	|Attack Summary	|MITRE Tactic|
+|Name |Quantity|
+|-----|--------|
+|Apple|3       |
+|Egg  |12      |
 
 
 
